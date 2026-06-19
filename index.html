@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYVEX LTD | Property Management & Serviced Accommodation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#fff;
+    color:#333;
+}
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+    background:#fff;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 0;
+}
+
+.logo img{
+    height:75px;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+}
+
+.nav-links li{
+    margin-left:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#0B1F4D;
+    font-weight:600;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#D4AF37;
+}
+
+.hero{
+    height:100vh;
+    background:linear-gradient(rgba(11,31,77,0.8),
+    rgba(11,31,77,0.8)),
+    url('https://images.unsplash.com/photo-1460317442991-0ec209397118?q=80&w=1600');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.hero-content{
+    max-width:800px;
+    margin:auto;
+}
+
+.hero h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#D4AF37;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:600;
+}
+
+section{
+    padding:90px 0;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    color:#0B1F4D;
+    font-size:36px;
+}
+
+.about{
+    background:#f8f9fb;
+}
+
+.about-content{
+    text-align:center;
+    max-width:900px;
+    margin:auto;
+    line-height:1.8;
+}
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.service-card{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    text-align:center;
+}
+
+.service-card h3{
+    color:#0B1F4D;
+    margin-bottom:15px;
+}
+
+.contact{
+    background:#0B1F4D;
+    color:white;
+}
+
+.contact-box{
+    text-align:center;
+}
+
+.contact-box h2{
+    margin-bottom:20px;
+}
+
+.contact-box p{
+    margin:10px 0;
+}
+
+.contact-box a{
+    color:#D4AF37;
+    text-decoration:none;
+}
+
+footer{
+    background:#06122e;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+.mobile-menu{
+    display:none;
+}
+
+@media(max-width:768px){
+
+.nav-links{
+    display:none;
+}
+
+.hero h1{
+    font-size:38px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.logo img{
+    height:60px;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="container">
+<div class="navbar">
+
+<div class="logo">
+<img src="logo.png" alt="NYVEX LTD">
+</div>
+
+<ul class="nav-links">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</div>
+</div>
+</header>
+
+<section class="hero" id="home">
+<div class="container">
+<div class="hero-content">
+<h1>NYVEX LTD</h1>
+<p>Professional Property Management, Serviced Accommodation & Investment Solutions</p>
+<a href="#contact" class="btn">Contact Us</a>
+</div>
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="container">
+<div class="section-title">
+<h2>About Us</h2>
+</div>
+
+<div class="about-content">
+<p>
+NYVEX LTD is a UK-based company specialising in property management,
+serviced accommodation, property sourcing, lettings and investment
+opportunities. We focus on delivering quality accommodation and
+professional management services for landlords, investors and guests.
+</p>
+</div>
+</div>
+</section>
+
+<section id="services">
+<div class="container">
+
+<div class="section-title">
+<h2>Our Services</h2>
+</div>
+
+<div class="services-grid">
+
+<div class="service-card">
+<h3>Property Management</h3>
+<p>Complete management solutions for landlords and investors.</p>
+</div>
+
+<div class="service-card">
+<h3>Serviced Accommodation</h3>
+<p>Comfortable short-term accommodation for business and leisure guests.</p>
+</div>
+
+<div class="service-card">
+<h3>Property Sourcing</h3>
+<p>Helping investors identify profitable property opportunities.</p>
+</div>
+
+<div class="service-card">
+<h3>Rent-to-Rent</h3>
+<p>Guaranteed rental solutions with professional management.</p>
+</div>
+
+<div class="service-card">
+<h3>Corporate Stays</h3>
+<p>Accommodation solutions tailored for business travellers.</p>
+</div>
+
+<div class="service-card">
+<h3>Consultancy</h3>
+<p>Expert advice on property investment and management strategies.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="container">
+
+<div class="contact-box">
+<h2>Contact NYVEX LTD</h2>
+
+<p>📞 07356 235522</p>
+
+<p>
+📧
+<a href="mailto:Cozy28@outlook.com">
+Cozy28@outlook.com
+</a>
+</p>
+
+<p>
+🌐 www.nyvex.co.uk
+</p>
+
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 NYVEX LTD. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
